@@ -1,0 +1,31 @@
+{
+  "name": "edufiles",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev":     "vite",
+    "build":   "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@cloudinary/react":    "^1.14.4",
+    "@cloudinary/url-gen":  "^1.22.0",
+    "@headlessui/react":    "^2.2.10",
+    "@tailwindcss/vite":    "^4.2.4",
+    "@vitejs/plugin-react": "^4.5.2",
+    "autoprefixer":         "^10.5.0",
+    "clsx":                 "^2.1.1",
+    "firebase":             "^12.12.1",
+    "lucide-react":         "^1.12.0",
+    "react":                "^19.2.5",
+    "react-dom":            "^19.2.5",
+    "react-dropzone":       "^15.0.0",
+    "react-hot-toast":      "^2.6.0",
+    "react-router-dom":     "^7.14.2",
+    "tailwindcss":          "^4.2.4"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
