@@ -12,7 +12,7 @@ const AuthContext = createContext();
 
 // ─── CONFIGURACIÓN DE SEGURIDAD ────────────────────────────────
 const SECRET_INVITE_CODE = import.meta.env.VITE_INVITE_CODE || 'EDU2026'; 
-const ADMIN_USERNAMES    = ['mauricio', 'profe', 'maitena']; // <--- Solo estos usuarios pueden SUBIR
+const ADMIN_USERNAMES    = ['mauricio', 'profe', 'maitena', 'joaquin']; // <--- Solo estos usuarios pueden SUBIR
 
 export function AuthProvider({ children }) {
   const [user,      setUser]      = useState(null);
